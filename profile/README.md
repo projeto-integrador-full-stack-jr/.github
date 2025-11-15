@@ -10,11 +10,11 @@ Seu objetivo é oferecer **orientação profissional personalizada**, baseada em
 Profissionais em início ou transição de carreira frequentemente enfrentam excesso de informações, conselhos superficiais e dificuldade em organizar prioridades.
 O **MentorIA** nasce para resolver esse problema oferecendo:
 
-✔ Planos de carreira **estruturados**,
-✔ Orientações **personalizadas por IA**,
-✔ Organização de metas e notas,
-✔ Histórico de mentorias,
-✔ E um painel administrativo completo para gestão da plataforma.
+* ✔ Planos de carreira **estruturados**,
+* ✔ Orientações **personalizadas por IA**,
+* ✔ Organização de metas e notas,
+* ✔ Histórico de mentorias,
+* ✔ E um painel administrativo completo para gestão da plataforma.
 
 O foco é transformar um problema real em uma solução digital **robusta, escalável e com impacto social**.
 
@@ -109,76 +109,6 @@ Estruturado por domínio de funcionalidades:
 * **pages/** – Páginas completas
 * **contexts/** – Estados globais (ex: Auth)
 * **hooks/** – Hooks reutilizáveis
-
----
-
-## ▶️ **Como Executar o Projeto**
-
-### **1. Pré-requisitos**
-
-* Git
-* Java 21 e Maven 3.9+
-* Node.js 18+
-* Variáveis de ambiente:
-
-  * `OPENAI_API_KEY`
-  * `JWT_SECRET`
-
----
-
-## ⚙️ **2. Executando o Back-end**
-
-```bash
-git clone https://github.com/projeto-integrador-full-stack-jr/backend.git
-cd backend
-```
-
-Configure as variáveis de ambiente:
-
-```
-JWT_SECRET=seu_segredo
-OPENAI_KEY=sua_chave_openai
-SPRING_DATASOURCE_URL=...
-SPRING_DATASOURCE_USERNAME=...
-SPRING_DATASOURCE_PASSWORD=...
-```
-
-Execute:
-
-```bash
-./mvnw spring-boot:run
-```
-
-Acesse:
-
-* API: [http://localhost:8080](http://localhost:8080)
-* Swagger: [http://localhost:8080/swagger-ui/index.html](http://localhost:8080/swagger-ui/index.html)
-
----
-
-## 💻 **3. Executando o Front-end**
-
-```bash
-git clone https://github.com/projeto-integrador-full-stack-jr/frontend.git
-cd frontend
-npm install
-```
-
-Crie o arquivo `.env`:
-
-```
-VITE_API_BASE_URL=http://localhost:8080
-```
-
-Rode o projeto:
-
-```bash
-npm run dev
-```
-
-Front-end disponível em:
-➡️ [http://localhost:5173](http://localhost:5173)
-
 ---
 
 ## 👥 **Equipe do Projeto**
