@@ -1,7 +1,10 @@
 # **MentorIA – Plataforma de Mentoria Profissional Inteligente**
 
-O **MentorIA** é uma plataforma web full-stack desenvolvida como o projeto integrador final do curso **Desenvolvedor Fullstack Jr (+PraTI / Codifica Edu)**.
-Seu objetivo é oferecer **orientação profissional personalizada**, baseada em Inteligência Artificial e estruturada de forma clara, acessível e aplicável ao dia a dia de profissionais em qualquer etapa da carreira.
+Inovador e disruptivo, o MentorIA surge para transformar a educação e apoiar quem busca crescimento profissional de forma séria e estruturada. Inspirado pela palestra de Jorge Audy sobre inovação, o projeto nasce como contraponto ao mercado saturado de “coaching vazio”, oferecendo planos práticos, mensuráveis e 100% personalizados, gerados a partir de dados objetivos, estratégias validadas e alinhados aos objetivos futuros de cada usuário.
+
+O MentorIA é uma plataforma web full-stack desenvolvida como projeto integrador final do curso Desenvolvedor Fullstack Jr +PraTI, criada para oferecer orientação profissional personalizada baseada em Inteligência Artificial. Seu propósito é entregar mentorias claras, acessíveis e realmente aplicáveis ao dia a dia de profissionais em qualquer etapa da carreira.
+
+O MentorIA não promete fórmulas mágicas: ele entrega caminhos reais, estruturados e possíveis para que qualquer profissional possa alcançar seus próximos passos com clareza, confiança e direção.
 
 ---
 
@@ -32,7 +35,7 @@ O foco é transformar um problema real em uma solução digital **robusta, escal
 
 ### 👨‍🏫 Orientação
 
-* **Jaques Antunes (Codifica Edu.)** – Professor responsável
+* **Jaques Antunes** – Professor responsável
 
 ---
 
@@ -73,28 +76,3 @@ O foco é transformar um problema real em uma solução digital **robusta, escal
 ### 🛠️ **Painel Administrativo (ADMIN)**
 
 * Gestão completa de **Usuários, Perfis, Metas, Notas e Resumos**
----
-
-## 🏗️ **Arquitetura**
-
-O projeto segue uma arquitetura moderna, escalável e baseada em **separação por funcionalidades**.
-
-### **Back-end**
-
-Padrão *Package by Feature*:
-
-* **Controller** – Endpoints e entrada das requisições
-* **Service** – Regras de negócio
-* **Repository** – Acesso ao banco de dados via JPA
-* **Shared/** – Configurações globais, segurança e exceções
-
-### **Front-end**
-
-Estruturado por domínio de funcionalidades:
-
-* **features/** – Lógica e componentes específicos
-* **components/** – UI reutilizável
-* **services/** – Comunicação com a API
-* **pages/** – Páginas completas
-* **contexts/** – Estados globais (ex: Auth)
-* **hooks/** – Hooks reutilizáveis
