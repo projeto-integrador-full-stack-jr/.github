@@ -48,31 +48,3 @@ O foco é transformar um problema real em uma solução digital **robusta, escal
 | **Banco de Dados** | PostgreSQL, Neon (Hospedagem PaaS), H2 (ambiente de teste) |
 | **DevOps & Infra** | Azure (Back-end), Vercel (Front-end), GitHub Actions (CI/CD) |
 | **Design e Documentação** | Figma, Swagger (OpenAPI) |
-
----
-
-## ✨ **Principais Funcionalidades**
-
-### 👤 **Autenticação e Segurança**
-
-* Cadastro e login com **JWT**
-* Login social com **Google OAuth2**
-
-### 🧭 **Perfil Profissional**
-
-* Onboarding guiado para criação do perfil (cargo, experiência, objetivos)
-* CRUD completo do perfil
-
-### 🤖 **Geração Inteligente de Mentorias**
-
-* Geração de **planos de carreira detalhados** via **Spring AI (OpenAI)**
-* Histórico de mentorias e resumos
-
-### 🗂 **Ferramentas de Organização**
-
-* CRUD de **Metas**
-* CRUD de **Notas**
-
-### 🛠️ **Painel Administrativo (ADMIN)**
-
-* Gestão completa de **Usuários, Perfis, Metas, Notas e Resumos**
