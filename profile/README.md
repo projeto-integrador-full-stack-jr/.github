@@ -20,6 +20,34 @@ O foco é transformar um problema real em uma solução digital **robusta, escal
 
 ---
 
+## 👥 **Equipe do Projeto**
+
+* **Levi Carlos de Lima Silva** – DevOps | Líder | PO
+* **Breno Ribeiro de Moura Fé** – Front-end | Vice-líder
+* **Alef Gabriel Torres Strogulski** – Back-end
+* **Ana Isabel Araújo Lima** – Front-end
+* **Gabriela Schumacher Neves** – UX/UI | Front-end
+* **Ronan Gorski Cadó** – DBA | Back-end
+* **William José de Moura da Rosa** – Back-end
+
+### 👨‍🏫 Orientação
+
+* **Jaques Antunes (Codifica Edu.)** – Professor responsável
+
+---
+
+## 🛠️ **Tecnologias Utilizadas**
+
+| Categoria | Tecnologias |
+| :--- | :--- |
+| **Front-end** | ReactJS, Vite, TailwindCSS, Axios, React Router |
+| **Back-end** | Java 21, Spring Boot, Spring Security (JWT + Roles), Spring Data JPA, Spring AI (OpenAI), Maven |
+| **Banco de Dados** | PostgreSQL, Neon (Hospedagem PaaS), H2 (ambiente de teste) |
+| **DevOps & Infra** | Azure (Back-end), Vercel (Front-end), GitHub Actions (CI/CD) |
+| **Design e Documentação** | Figma, Swagger (OpenAPI) |
+
+---
+
 ## ✨ **Principais Funcionalidades**
 
 ### 👤 **Autenticação e Segurança**
@@ -45,45 +73,6 @@ O foco é transformar um problema real em uma solução digital **robusta, escal
 ### 🛠️ **Painel Administrativo (ADMIN)**
 
 * Gestão completa de **Usuários, Perfis, Metas, Notas e Resumos**
-
----
-
-## 🛠️ **Tecnologias Utilizadas**
-
-### **Front-end**
-
-* ReactJS
-* Vite
-* TailwindCSS
-* Axios
-* React Router
-
-### **Back-end**
-
-* Java 21
-* Spring Boot
-* Spring Security (JWT + Roles)
-* Spring Data JPA
-* Spring AI (OpenAI)
-* Maven
-
-### **Banco de Dados**
-
-* PostgreSQL
-* Neon (Hospedagem PaaS)
-* H2 (ambiente de teste)
-
-### **DevOps & Infra**
-
-* Azure (Back-end)
-* Vercel (Front-end)
-* GitHub Actions (CI/CD)
-
-### **Design e Documentação**
-
-* Figma
-* Swagger (OpenAPI)
-
 ---
 
 ## 🏗️ **Arquitetura**
@@ -109,18 +98,3 @@ Estruturado por domínio de funcionalidades:
 * **pages/** – Páginas completas
 * **contexts/** – Estados globais (ex: Auth)
 * **hooks/** – Hooks reutilizáveis
----
-
-## 👥 **Equipe do Projeto**
-
-* **Levi Carlos de Lima Silva** – DevOps | Líder Técnico | PO
-* **Breno Ribeiro de Moura Fé** – Front-end | Vice-líder
-* **Alef Gabriel Torres Strogulski** – Back-end
-* **Ana Isabel Araújo Lima** – Front-end
-* **Gabriela Schumacher Neves** – UX/UI | Front-end
-* **Ronan Gorski Cadó** – DBA | Back-end
-* **William José de Moura da Rosa** – Back-end
-
-### 👨‍🏫 Orientação
-
-* **Jaques Antunes (Codifica Edu.)** – Professor responsável
